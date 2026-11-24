@@ -1,0 +1,28 @@
+{
+  "name": "@wikshi/glasses",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5173 --strictPort --host",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test 'test/*.test.ts'",
+    "pack": "vite build && evenhub pack app.json dist",
+    "sim": "evenhub-simulator --automation-port 9898 http://localhost:5173"
+  },
+  "dependencies": {
+    "@deepgram/agents": "0.2.0",
+    "@evenrealities/even_hub_sdk": "0.0.16",
+    "@evenrealities/pretext": "0.1.4",
+    "@maticsh/glasses": "0.2.0",
+    "@maticsh/phone": "0.2.0",
+    "@wikshi/shared": "workspace:*",
+    "open-bot-avatar": "0.3.0"
+  },
+  "devDependencies": {
+    "@maticsh/testing": "0.2.0",
+    "typescript": "7.0.2",
+    "vite": "8.3.8"
+  }
+}
