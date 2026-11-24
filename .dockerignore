@@ -1,0 +1,11 @@
+**/node_modules
+**/dist
+.env
+.env.*
+!.env.example
+secrets
+*.ehpk
+apps/lab
+apps/glasses
+docs
+.git

@@ -1,0 +1,44 @@
+# Render blueprint (not deployed yet). One always-on web service: it holds the
+# WebSockets, the per-device agent sessions and the background worker, so it
+# must run as a single instance. Secrets are set in the dashboard (sync: false).
+services:
+  - type: web
+    name: wikshi-api
+    runtime: docker
+    plan: standard            # 2 GB: agent sessions are ~240 MB each
+    numInstances: 1
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase: { name: wikshi-db, property: connectionString }
+      - key: PUBLIC_BASE_URL
+        value: https://app.wikshi.xyz
+      - key: GLASSES_APP_URL
+        value: https://app.wikshi.xyz
+      - { key: ANTHROPIC_API_KEY, sync: false }
+      - { key: DEEPGRAM_API_KEY, sync: false }
+      - { key: GOOGLE_OAUTH_CLIENT_ID, sync: false }
+      - { key: GOOGLE_OAUTH_CLIENT_SECRET, sync: false }
+      - { key: GOOGLE_CLOUD_PROJECT_ID, sync: false }
+      - { key: NOTION_OAUTH_CLIENT_ID, sync: false }
+      - { key: NOTION_OAUTH_CLIENT_SECRET, sync: false }
+      - { key: RESEND_API_KEY, sync: false }
+      - { key: TOKEN_ENC_KEY, sync: false }
+      - { key: SESSION_SECRET, sync: false }
+      - { key: DEMO_ACCOUNT_EMAIL, sync: false }
+      - key: PERSONA_FROM_DOMAIN
+        value: wikshi.xyz
+      - key: VOICE_MODEL
+        value: claude-haiku-5-5
+      - key: DAILY_AI_CENTS
+        value: "300"
+      - key: MAX_LIVE_SESSIONS
+        value: "6"
+      - key: MAX_AGENT_JOBS
+        value: "2"
+databases:
+  - name: wikshi-db
+    plan: basic-256mb
+    postgresMajorVersion: "17"
