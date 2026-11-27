@@ -1,0 +1,12 @@
+packages:
+  - apps/*
+  - packages/*
+  - tools/*
+allowBuilds:
+  esbuild: true
+  # pulled in by pi-ai's other providers; Wikshi only uses Anthropic, so their install scripts never run
+  '@google/genai': false
+  protobufjs: false
+minimumReleaseAgeExclude:
+  - pg-boss@12.39.0
+  - simple-icons@16.38.1
