@@ -1,0 +1,42 @@
+{
+  "name": "@wikshi/server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file=../../.env src/main.ts",
+    "start": "node src/main.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "0.3.330",
+    "@anthropic-ai/sdk": "1.12.0",
+    "@deepgram/sdk": "5.20.0",
+    "@earendil-works/pi-agent-core": "1.6.0",
+    "@earendil-works/pi-ai": "1.6.0",
+    "@fastify/cookie": "11.1.5",
+    "@fastify/cors": "11.4.3",
+    "@fastify/formbody": "9.0.2",
+    "@fastify/websocket": "11.3.7",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@notionhq/client": "5.31.1",
+    "@wikshi/shared": "workspace:*",
+    "fastify": "5.12.8",
+    "google-auth-library": "11.3.4",
+    "googleapis": "190.0.0",
+    "open-bot-avatar": "0.3.0",
+    "pg-boss": "12.39.0",
+    "pino": "10.4.0",
+    "postgres": "4.1.1",
+    "resend": "6.39.0",
+    "simple-icons": "16.38.1",
+    "three": "0.170.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vitest": "5.1.1"
+  }
+}
