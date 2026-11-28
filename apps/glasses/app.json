@@ -1,0 +1,26 @@
+{
+  "package_id": "com.wikshi.glasses",
+  "edition": "202601",
+  "name": "Wikshi",
+  "version": "0.2.0",
+  "min_app_version": "2.2.10",
+  "min_sdk_version": "0.0.16",
+  "entrypoint": "index.html",
+  "permissions": [
+    {
+      "name": "network",
+      "desc": "Connect to the Wikshi server to load your decisions and send your approvals.",
+      "whitelist": [
+        "https://app.wikshi.xyz",
+        "wss://app.wikshi.xyz"
+      ]
+    },
+    {
+      "name": "g2-microphone",
+      "desc": "Hear you while you hold the touchpad (and right after Wikshi asks you something) so you can talk to it on any screen. Audio is transcribed live and not stored."
+    }
+  ],
+  "supported_languages": [
+    "en"
+  ]
+}
