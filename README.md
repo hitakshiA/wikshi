@@ -90,6 +90,10 @@ A founder's real day on real accounts: a board call at three, a partner contract
 - [What it is](#what-it-is)
 - [Decide in one tap](#decide-in-one-tap)
 - [Change it by talking](#change-it-by-talking)
+- [Quiet in meetings](#quiet-in-meetings)
+- [One sentence, four apps](#one-sentence-four-apps)
+- [Answers from your own files](#answers-from-your-own-files)
+- [Times that work in both time zones](#times-that-work-in-both-time-zones)
 - [Hey Even](#hey-even)
 - [What it does](#what-it-does)
 - [How it's built](#how-its-built)
@@ -114,6 +118,8 @@ Wikshi does that work, and the G2's lens is where you decide it.
 - **Quiet the rest of the time.** Nothing takes over the lens while you are in a meeting. When it ends, one card says what came in.
 - **A companion, not a feed.** Your Wikshi has a face. It works, waits and celebrates with you, and when nothing needs you the lens says "all clear".
 
+<p align="center"><img src="docs/media/crew.gif" alt="The companions you can pick, each working, thinking and celebrating" width="100%"></p>
+
 ---
 
 ## Decide in one tap
@@ -134,9 +140,42 @@ Opening a tab from Home works through it card by card, with a running count ("3 
 
 ## Change it by talking
 
+<img src="docs/media/talk.gif" alt="Hold, say 'make it fifteen, the hire moved to March', let go, and the card comes back with the change marked" width="100%">
+
 Hold the touchpad on any screen and say it: "make it warmer", "move the supplier call to tomorrow morning", "file the contract, mark them signed and thank Dana". The lens clears while you speak, shows your words as you say them, and comes back with the change marked ("edited: …"). "Undo that" takes it back. Names you say are looked up while you're still talking, so the answer needs fewer steps.
 
-While it works, the lens names what it's reading: `Drive · "tracker"` → `found Partner tracker` → `reading Finance plan 2026 · Sheets`.
+### You see the work
+
+<img src="docs/media/seework.gif" alt="The lens names each search, file and thread Wikshi reads while it answers" width="100%">
+
+While it answers, the lens names what it's actually reading (`Drive · "finance plan"` → `found Finance plan 2026` → `reading Finance plan 2026 · Sheets`), not a spinner. Each line is the tool running right now, in your words, so you know the answer comes from your own files.
+
+## Quiet in meetings
+
+<img src="docs/media/quiet.gif" alt="During the board call the lens stays clear; when it ends, one card says three things came in" width="100%">
+
+Nothing takes over the lens while you're in a meeting: no pings, no banners, no voice. The moment it ends, one card says what came in ("while you were in · board call: 3 things came in"), and a tap works through them one by one. Briefs land ten minutes before; "not now" during a meeting means after it; an interruption budget (3 a day) and "stop interrupting me for X" cover the rest.
+
+## One sentence, four apps
+
+<img src="docs/media/acrossapps.gif" alt="One sentence becomes four steps in Drive, Sheets, Notion and Gmail; each ticks only after it is read back from its app" width="100%">
+
+- **One card for the whole job.** Everything prepared for one request is one card: file it in Drive, update the tracker row in Sheets, move the deal in Notion, thank Dana in Gmail.
+- **In order.** Each step runs after the one before it.
+- **Checked, not assumed.** A step only ticks after it's read back from the app it changed.
+- **Undoable.** One tap takes all four back.
+
+## Answers from your own files
+
+<img src="docs/media/answers.gif" alt="Clari asks for runway; Wikshi reads the Finance plan sheet and the reply carries the real figure with its source" width="100%">
+
+When someone asks for a figure the thread doesn't hold, Wikshi finds the right Sheet, Doc or Notion page, puts the real number in the reply with where it came from, and shares the file view-only as it sends.
+
+## Times that work in both time zones
+
+<img src="docs/media/schedule.gif" alt="London and Shenzhen working hours overlap at 09:00 London, 17:00 Shenzhen; the move is shown in both" width="100%">
+
+A clash gets a card to move one meeting. Wikshi finds a slot inside both people's working hours and shows it in both zones, then moves the invite and tells them when you tap.
 
 ## Hey Even
 
@@ -198,6 +237,8 @@ Stack: TypeScript (strict) · Fastify · Postgres · Even Hub SDK · pi agent lo
 ---
 
 ## Safety and privacy
+
+<img src="docs/media/safety.gif" alt="A first-time recipient needs a second tap; voice can't approve it; 5-second undo; checked in the app; logged on the phone" width="100%">
 
 - **Your tap, every time.** Nothing is sent, shared, booked or changed without your tap (or your "send it").
 - **A second tap for new people.** Anything prepared from mail that would reach someone you've never emailed needs a second tap, and voice alone can't approve it.
