@@ -6,6 +6,7 @@ import { log } from '../log.ts'
 // someone Wikshi knows ("move the supplier call with Kevin…"), their recent threads, open promises
 // and next meeting are read, so the turn starts with them in hand: the agent skips the
 // find-contact / search-mail round trips it would otherwise make after the user stops speaking.
+// This uses speculative tool execution from partial speech.
 
 interface Person { email: string; name: string; first: string }
 const roster = new Map<string, { at: number; people: Person[] }>()

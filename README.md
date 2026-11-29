@@ -268,6 +268,7 @@ evenhub-simulator http://localhost:5173
 ## Testing
 
 - `pnpm --filter @wikshi/glasses test`: the glasses app against a fake pair of glasses.
+- `apps/server/test/e2e`: end-to-end scenarios against a real test account (voice, Gmail, Calendar, Sheets, Docs, Drive, Tasks, Contacts, Notion, across-app cards, undo, safety).
 - `apps/server/test/demo/seed-emma.ts`: seeds the demo video's day (a founder's launch week) on a test account; every other person is a wikshi.xyz mailbox.
 
 ## Repository layout
@@ -278,9 +279,7 @@ evenhub-simulator http://localhost:5173
 | `apps/server` | WebSocket hub, the Wikshi agent (`src/agent`), Google and Notion integrations, voice (`src/voice`), Hey Even (`src/evenAgent.ts`), the website (`src/companion`), background worker, demo world (`src/world`) |
 | `apps/lab` | Display and motion experiments used to design the glasses UI |
 | `packages/shared` | Types and the protocol shared by server and glasses; avatar definitions |
-
-| Doc | |
-|---|---|
+| `docs/media/` | Images and demos used in this README |
 
 ## Third-party code and credits
 

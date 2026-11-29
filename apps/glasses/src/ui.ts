@@ -1,5 +1,6 @@
 // Wikshi lens renderer. One fixed skeleton (8 text boxes + 2 images) is
 // created once; every screen after that is text/brightness updates and small
+// sprite swaps, so nothing flickers on hardware.
 import { TextContainerProperty, ImageContainerProperty, MenuContainerProperty, MenuItemProperty } from '@evenrealities/even_hub_sdk'
 import { getTextWidth, measureTextWrap } from '@evenrealities/pretext'
 import { bar, missingGlyphs } from '@maticsh/glasses'

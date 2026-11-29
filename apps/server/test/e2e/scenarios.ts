@@ -866,6 +866,7 @@ scenario('slides: "on slide 2 change 1.8M to 2.1M" edits that slide only, undo p
 
 const filter = process.argv[2]
 
+// ---- research pass features ---------------------------------------------------------------
 scenario('show the work: the lens names what Wikshi is reading while it works', async () => {
   const t0 = Date.now()
   await talk('Search my Drive for "tracker" and tell me the name of the newest file.')
