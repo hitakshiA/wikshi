@@ -98,7 +98,6 @@ A founder's real day on real accounts: a board call at three, a partner contract
 - [Run it yourself](#run-it-yourself)
 - [Testing](#testing)
 - [Repository layout](#repository-layout)
-- [Build timeline note](#build-timeline-note)
 - [Third-party code and credits](#third-party-code-and-credits)
 
 ---
@@ -251,16 +250,6 @@ evenhub-simulator http://localhost:5173
 
 | Doc | |
 |---|---|
-
-## Build timeline note
-
-Development started on **Nov 22, 2026**, one day before the official build period (Nov 23 to 29). That day covered:
-- Research, and the product, UX and design docs.
-- The display lab (`apps/lab`).
-- Account and API setup.
-- A working first version of the product: the server and agent, the glasses app, voice, and the Gmail, Calendar, Drive and Notion integrations.
-
-Work from Nov 23 onward is in the build period. The commit history keeps the real dates.
 
 ## Third-party code and credits
 
