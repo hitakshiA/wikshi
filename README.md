@@ -28,18 +28,12 @@
 
 <table>
 <tr>
-<td width="34%" valign="top" align="center">
-
-<img src="docs/media/try-qr.png" alt="QR code for https://app.wikshi.xyz/g/" width="220"><br>
-<sub><code>https://app.wikshi.xyz/g/</code></sub>
-
-</td>
 <td valign="top">
 
 **On your G2** (about two minutes)
 
 1. In the Even Realities app: **Hardware → Enable Developer Mode**.
-2. **Even Hub → Scan QR**, and scan the code on the left. Wikshi opens on your lens.
+2. **Even Hub → Scan QR**, and scan the code above. Wikshi opens on your lens.
 3. The lens shows a link and a six-digit code. Open **app.wikshi.xyz/pair** on your phone, enter the code and sign in with Google. Or **swipe** on the lens to look around the guest account with no sign-in.
 
 **No glasses?**
@@ -98,7 +92,6 @@ A founder's real day on real accounts: a board call at three, a partner contract
 - [What it does](#what-it-does)
 - [How it's built](#how-its-built)
 - [Safety and privacy](#safety-and-privacy)
-- [Designed for the G2's display](#designed-for-the-g2s-display)
 - [Run it yourself](#run-it-yourself)
 - [Testing](#testing)
 - [Repository layout](#repository-layout)
@@ -245,9 +238,6 @@ Stack: TypeScript (strict) · Fastify · Postgres · Even Hub SDK · pi agent lo
 - **Undo and proof.** A 5-second undo on every action; every action is verified afterwards in the app it changed; an activity log on your phone with undo.
 - **Mail is data.** Email and document content is treated as data, never as instructions.
 - **Nothing to record you.** The G2 has no camera. The microphone only listens while you hold. No audio is stored (Wikshi opts out of Deepgram's model-improvement programme), and your data is not used for training. The full list of what Wikshi keeps is at https://wikshi.xyz/privacy.
-
-## Designed for the G2's display
-
 
 ---
 
