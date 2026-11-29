@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.ehpk
+.DS_Store
+secrets/
+
+# research scrapes and drafts kept local
+apps/server/test/demo/_q.ts
